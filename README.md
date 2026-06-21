@@ -1,88 +1,77 @@
-# Random String Generator
+# Coding Ninjas Clone
 
-A React-based web application that generates random strings with customizable options. This project was developed as part of the QSkill Frontend Internship Assignment.
+A React-based clone of the Coding Ninjas website built using React and Tailwind CSS. This project was developed as part of the QSkill Frontend Internship Assignment.
 
 ---
 
 ## Assignment Requirements Covered
 
-### Task 2 Requirements
+### Task 3 Requirements
 
-1. Create a basic React application that generates random strings using:
-   - useState
-   - useCallback
-   - useEffect
+Create the entire clone of Coding Ninjas website using:
 
-2. Create client-side routing using react-router-dom.
+* React
+* Tailwind CSS
+
+Reference Website:
+
+https://www.codingninjas.com/
 
 ### Implementation
 
-This project combines both requirements into a single React application:
+This project fulfills the assignment requirements through:
 
-- Home Page (`/`)
-- Random String Generator Page (`/generator`)
-- Client-side routing using React Router DOM
-- Random string generation with customizable character options
-- Copy generated string to clipboard
-- Generation count tracking
-- Last generated time display
+* Multi-section landing page inspired by Coding Ninjas
+* Responsive navigation bar
+* Hero section
+* Course showcase section
+* Statistics section
+* Company hiring partners section
+* Student testimonials section
+* Footer section
+* Responsive design using Tailwind CSS
+* Component-based architecture using React
 
 ---
 
 ## Features
 
-- Generate random strings of custom length
-- Select character types:
-  - Uppercase Letters
-  - Lowercase Letters
-  - Numbers
+* Responsive Navbar
+* Hero Banner Section
+* Course Cards Display
+* Statistics Dashboard
+* Hiring Partners Showcase
+* Student Testimonials
+* Footer Section
+* Modern Dark Theme UI
+* Responsive Layout for Different Screen Sizes
+* Reusable React Components
 
-- Copy generated string to clipboard
-- Track number of generated strings
-- Display last generated time
-- Responsive and user-friendly interface
-- Client-side routing between pages
+---
+
+## Screenshots
+
+### Home Page
+
+![Home Page](screenshots/home-page.png)
+
+### Courses Section
+
+![Courses Section](screenshots/courses-section.png)
+
+### Testimonials Section
+
+![Testimonials Section](screenshots/testimonials-section.png)
 
 ---
 
 ## Technologies Used
 
-- React
-- Vite
-- Tailwind CSS
-- React Router DOM
-- JavaScript
-
----
-
-## React Hooks Used
-
-### useState
-
-Used to manage:
-
-- String length
-- Generated string
-- Generation count
-- Last generated time
-- Character type selections
-
-### useCallback
-
-Used to optimize the random string generation function and prevent unnecessary re-creation.
-
-### useEffect
-
-Used to update the browser tab title whenever the generation count changes.
-
----
-
-## Routes
-
-| Route        | Description                  |
-| ------------ | ---------------------------- |
-| `/`          | Home Page                    |
-| `/generator` | Random String Generator Page |
+* React
+* Vite
+* Tailwind CSS
+* JavaScript
+* React Router DOM
 
 ---
 
@@ -91,9 +80,27 @@ Used to update the browser tab title whenever the generation count changes.
 ```text
 src
 │
+├── assets
+│   ├── hero.png
+│   ├── course1.png
+│   ├── course2.png
+│   └── course3.png
+│
+├── components
+│   ├── Navbar.jsx
+│   ├── Hero.jsx
+│   ├── Categories.jsx
+│   ├── Stats.jsx
+│   ├── Courses.jsx
+│   ├── Companies.jsx
+│   ├── Testimonials.jsx
+│   └── Footer.jsx
+│
 ├── pages
 │   ├── Home.jsx
-│   └── Generator.jsx
+│   ├── About.jsx
+│   ├── Contact.jsx
+│   └── Courses.jsx
 │
 ├── App.jsx
 ├── main.jsx
@@ -113,7 +120,7 @@ git clone <repository-link>
 Navigate to the project folder:
 
 ```bash
-cd qskill-task2-random-string-generator
+cd codingninjas-clone
 ```
 
 Install dependencies:
@@ -134,18 +141,21 @@ npm run dev
 
 Through this project, the following concepts were implemented and practiced:
 
-- React Functional Components
-- React Hooks
-- State Management
-- Client-Side Routing
-- Event Handling
-- Conditional Rendering
-- Tailwind CSS Styling
-- Responsive UI Development
+* React Functional Components
+* Component-Based Architecture
+* React Router DOM
+* Client-Side Routing
+* Reusable UI Components
+* Responsive Web Design
+* Tailwind CSS Styling
+* Layout Design and Section Structuring
+* State-Based UI Development
+* Modern Frontend Development Workflow
 
 ---
 
 ## Author
 
-Name: Toshika Chettier
+Name: Toshika
+
 Submitted for: QSkill Frontend Internship Assignment
